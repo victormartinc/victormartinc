@@ -29,6 +29,6 @@ over MQTT with mutual TLS and my own CA.
 
 ---
 
-🌐 [victormartinc.com](https://victormartinc.com) · 📄 [Résumé](https://victormartinc.com/assets/cv/victor-martin-cv-en.pdf) · 💼 [LinkedIn](https://linkedin.com/in/victormartinca) · ✉️ victor@victormartinc.com
+🌐 [victormartinc.com](https://victormartinc.com) · 📄 [CV](https://victormartinc.com/assets/cv/victor-martin-cv-en.pdf) · 💼 [LinkedIn](https://linkedin.com/in/victormartinca) · ✉️ victor@victormartinc.com
 
 > *si porta el meu nom, funciona*

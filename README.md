@@ -31,4 +31,4 @@ over MQTT with mutual TLS and my own CA.
 
 ✉️ victor@victormartinc.com🌐 · [victormartinc.com](https://victormartinc.com) · 💼 [LinkedIn](https://linkedin.com/in/victormartinca) · 📄 [CV](https://victormartinc.com/assets/cv/victor-martin-cv-en.pdf) 
 
-> *The hard part isn't making it work. It's keeping it working.*
+> *The value of engineering lies in the decisions.*

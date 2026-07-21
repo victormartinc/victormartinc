@@ -1,6 +1,6 @@
 ## Hello, I'm Víctor 👋
 
-ICT Systems Engineer from Manresa, Catalonia. I build software, systems and
+ICT Systems Engineer from Manresa, Barcelona, Spain. I build software, systems and
 applied AI — from the idea all the way to production — and I keep it running on
 my own infrastructure.
 
